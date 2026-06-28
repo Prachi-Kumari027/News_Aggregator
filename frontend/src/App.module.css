@@ -1,0 +1,72 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout {
+  flex: 1;
+  display: flex;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+  padding: 24px 24px 0;
+  gap: 40px;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding-bottom: 40px;
+}
+
+.searchContext {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.searchContext strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.clearSearch {
+  font-size: 12px;
+  color: var(--accent);
+  padding: 2px 8px;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  transition: opacity 0.1s;
+}
+
+.clearSearch:hover {
+  opacity: 0.8;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.footerSub {
+  font-size: 12px;
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+    gap: 20px;
+    padding: 16px 16px 0;
+  }
+}
